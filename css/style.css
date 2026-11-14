@@ -1,14 +1,42 @@
 
 /*
-LIVING IN TURKEY - STYLESHEET
+Living in Turkey - Stylesheet
+INFS 2400 Group Project
 
-This file will contain:
-- Website colors and fonts
+This file controls the appearance of our website.
+
+Things to add later:
 - Navigation bar styling
-- Background colors
-- Images and card styling
-- Spacing and page layouts
-- Responsive design adjustments
-
-Keep styling consistent across all pages.
+- Website colors and fonts
+- Section backgrounds
+- Image sizes and placement
+- Spacing between sections
+- Mobile-friendly layouts
 */
+
+/* General website styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* Navigation bar */
+/* Add navigation styling here */
+
+
+/* Website sections */
+/* Add section styling here */
+
+
+/* Images */
+/* Add image styling here */
+
+
+/* Footer */
+/* Add footer styling here */
