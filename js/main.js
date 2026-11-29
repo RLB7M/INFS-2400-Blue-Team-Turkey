@@ -1,4 +1,4 @@
-// Innovative component: "Plan your path" personalized guide
+// Innovative component
 (function(){
 var paths={
  student:{t:"Your research path",l:[["Culture and traditions","culture.html"],["Food and eating customs","food.html"],["Reliable sources to cite","resources.html"]],c:["Pick one topic, such as holidays or hospitality","Read the culture page, then verify facts with official links","Cite the sources listed on Resources"]},
